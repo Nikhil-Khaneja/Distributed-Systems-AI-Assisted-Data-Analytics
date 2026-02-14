@@ -1,0 +1,6 @@
+.DS_Store
+Homework1_Nikhil.docx
+.env
+*.log
+app.py
+*.csvassets/MoviesDataset/*.csv
